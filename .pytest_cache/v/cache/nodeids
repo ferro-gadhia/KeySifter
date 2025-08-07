@@ -1,0 +1,4 @@
+[
+  "tests/test_regexes.py::test_aws_key",
+  "tests/test_regexes.py::test_jwt"
+]

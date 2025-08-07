@@ -1,0 +1,3 @@
+FROM python:3.9
+ENV SECRET_KEY=plaintext123
+EXPOSE 8000

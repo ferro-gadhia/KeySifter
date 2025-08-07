@@ -1,0 +1,28 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+env/
+.VENV/
+.venv/
+
+# Ignore dotenv files (API keys, secrets)
+.env
+
+# Ignore test cache
+.pytest_cache/
+.cache/
+
+# Ignore reports (optional, if you don’t want to commit them)
+reports/*.json
+reports/*.md
+
+# VSCode project files (if you’re using it)
+.vscode/
+
+# macOS system files
+.DS_Store
