@@ -26,3 +26,7 @@ reports/*.md
 
 # macOS system files
 .DS_Store
+
+KeySifter/
+KeySifter-backup/
+SigilArc/
