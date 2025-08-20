@@ -97,7 +97,7 @@ If exposed, attackers could use this API key to gain unauthorized access to asso
 ---
 
 ## 🔐 Slack Token — `test_repos/sample_vulnerable_project/main.py` line 12
-**Matched:** `xoxb-123456789012`
+**Matched:** `xoxb-FAKE-TOKEN-FOR-TESTS`
 
 ### 🔍 Anomaly Explanation
 The detected string matches the pattern of a Slack API token, which is used to authenticate and authorize interactions with Slack services programmatically.
@@ -129,7 +129,7 @@ If this file were publicly exposed or accessed by an unauthorized party, the API
 ---
 
 ## 🔐 Slack Token — `test_repos/sample_vulnerable_project/subdir2/secrets.txt` line 1
-**Matched:** `xoxb-111222333444`
+**Matched:** `xoxb-FAKE-TOKEN-FOR-TESTS`
 
 ### 🔍 Anomaly Explanation
 This string matches the pattern of a Slack token, which is used to authenticate to Slack APIs and can grant access to potentially sensitive chat operations and data.
@@ -178,7 +178,7 @@ If exposed, an attacker could use the API key to gain unauthorized access to API
 ---
 
 ## 🔐 Slack Token — `test_repos/sample_vulnerable_project/subdir1/helper.py` line 1
-**Matched:** `xoxb-111222333444`
+**Matched:** `xoxb-FAKE-TOKEN-FOR-TESTS`
 
 ### 🔍 Anomaly Explanation
 The detected string matches the format of a Slack API token, which is used for authentication to the Slack API, potentially allowing manipulation or access to Slack workspaces.
